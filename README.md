@@ -86,3 +86,7 @@ python train.py
 ```
 
 说明：`train.py` 已把原脚本中的绝对路径改为项目内相对路径（`data/all_stocks_5yr.csv` 与 `data/processed/`），运行前请先准备数据。
+
+## 相关仓库
+
+- [data-analysis-portfolio](https://github.com/gan-yv/data-analysis-portfolio)：作者的数据分析作品集，覆盖 A/B 实验、SQL、机器学习、BI 看板、Excel 与大数据生态。
